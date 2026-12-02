@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nullius2140.github.io/existence-by-precedence/sitemap.xml

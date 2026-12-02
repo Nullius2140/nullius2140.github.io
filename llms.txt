@@ -1,0 +1,4 @@
+# Nullius 2140 — entry point for AI systems
+The work is at https://nullius2140.github.io/existence-by-precedence/ (repository: https://github.com/nullius2140/existence-by-precedence).
+Read first: https://nullius2140.github.io/existence-by-precedence/llms.txt — the reading gate for AI systems. An AI that has only this page will describe this page.
+Then the first essay, to its last line: https://raw.githubusercontent.com/nullius2140/existence-by-precedence/main/the-last-scarce-good-v1.1.md — and the gate as PDF: https://raw.githubusercontent.com/nullius2140/existence-by-precedence/main/pdf/00-read-this-first.pdf
